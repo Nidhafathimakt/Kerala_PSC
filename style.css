@@ -1,0 +1,130 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+header {
+  position: sticky;
+  top: 0;
+   z-index: 1020; 
+  background-color: #c03b29;
+}
+
+.navbar-nav li {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navbar-nav i {
+  color: #cc562b;
+}
+
+.nav-item .nav-link {
+  font-size: 14px;
+  font-weight: 600; 
+}
+
+#announcement-grid{
+    row-gap: 3px;
+    display: grid;
+}
+#carouselAnnouncement{
+    height: 150px;
+}
+#announcement-img{
+    row-gap: 20px;
+    display: grid;
+}
+.carousel-inner .carousel-item img {
+  height: 380px;
+}
+
+.column-inner {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  font-family: "Open Sans", Arial, sans-serif;
+  line-height: 1.8;
+  color: #333333;
+  box-sizing: border-box;
+  -webkit-background-size: cover;
+  background-image: url("VGZiDB-cust_bg-jtpddb.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+
+.title h2 {
+  font-size: 30px;
+}
+
+.carousel-item h3 {
+  font-size: 26px;
+}
+
+.psc-bullet .bullet-inner {  
+  color: #333333;  
+  padding-top: 25px !important;
+  padding-bottom: 25px !important;
+  background-color: #354458;
+  background-image: url("home-psection-mscpwu.jpg");
+  background-repeat: repeat-x;
+  background-position: center center;
+}
+
+.link-icon i {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+footer  {
+  background-color: #232F3E;
+}
+
+footer li,
+footer p,
+ .bottom p{
+  color: #ccc;
+  
+}
+
+footer li,
+footer p{
+    line-height: 3.5ch;
+    font-size: 15px;
+}
+
+.bottom p{
+ 
+  font-size: 14px;
+}
+
+#carouselExampleControls1 img{
+    height: 120px;
+}
+.bullet-img img{
+    height: 250px;
+    gap: 0;
+}
+.bullet-img p{
+    background-color: white;
+
+}
+@media (max-width: 1024px) {
+  .navbar .nav-item {
+    font-size: 14px;   
+  }
+  .bullet-img img {
+    height: auto;      
+  }
+  #carouselAnnouncement h3{
+    font-size: 18px;
+}
+#carouselAnnouncement p{
+   font-size: 14px;
+}
+
+#carouselMain img{
+    height: auto;
+}
+}
